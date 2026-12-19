@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/system-scan?username=fieqah-faisal&theme=matrix" width="100%" alt="fieqah-faisal system scan" />
-
 <a href="https://github.com/fieqah-faisal">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=900&height=60&lines=SYAFIEQAH+BINTI+AHMAD+SHUKRI;Cybersecurity+%26+Network+Infrastructure;Network+Operations+%7C+Cloud+Security+%7C+Builder" alt="Typing introduction" />
 </a>
@@ -19,13 +17,13 @@
 
 **Cybersecurity student focused on Network Operations, Cloud Security, and Cyber-Physical Systems.**
 
-I don't just write code — I deploy infrastructure, troubleshoot networks, secure systems, and build tools that solve real operational problems.
+I deploy infrastructure, troubleshoot networks, secure systems, and build tools for day-to-day operations.
 
 Currently:
 
-- ☁️ Cloud Center of Excellence Intern @ **Maybank**
+- 🔐 Project Lead @ **APU MITRE eCTF 2027**
 - 🌐 Senior Network Assistant @ **APU Network Operations Centre**
-- 🎓 BSc (Hons) Computer Science (Cybersecurity) @ **APU**
+- 🎓 Year 3 · BSc (Hons) Computer Science (Cybersecurity) @ **APU**
 - 🚀 Aspiring **Network Engineer**
 
 ---
@@ -79,7 +77,7 @@ I enjoy building beyond prototypes — including deployment, documentation, user
 
 ### `01  Caventas — Agentic Incident Response Planner`
 
-**HackAI 2026 · Agentic Cyber Defense**
+**HackAI Malaysia 2026 · Top 15 Grand Finalist · Agentic Cyber Defense**
 
 An evidence-driven Incident Response Planner that reconstructs incidents, analyzes evidence, retrieves approved security guidance, and proposes prioritized response actions while keeping a human analyst in control.
 
@@ -89,7 +87,25 @@ An evidence-driven Incident Response Planner that reconstructs incidents, analyz
 
 ---
 
-### `02  SuiSure — Secure Merchant Payment Assistant`
+### `02  MITRE eCTF 2027 — Embedded Systems Security`
+
+**Ongoing · APU Project Lead**
+
+Leading APU’s preparation for the 2027 MITRE Embedded Capture the Flag competition. I coordinate the technical teams and organise onboarding and shared learning resources as we prepare to build a secure system on the TI MSPM0L2228 microcontroller.
+
+---
+
+### `03  Titian — Flood Rescue Coordination`
+
+Built with team B0B, Titian is a flood-response prototype that turns resident SOS reports into cases for rescue coordinators. It replans routes when verified roads close and demonstrates a switch to boat transport when no verified road route remains.
+
+**Tech:** Firebase · Firestore · Agentic AI
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117)](https://github.com/fieqah-faisal/titian-b0b)
+
+---
+
+### `04  SuiSure — Secure Merchant Payment Assistant`
 
 **MUBA Blockchain Hackathon 2026**
 
@@ -105,7 +121,7 @@ Includes Google zkLogin, Sui smart contracts, Testnet USDC settlement, and secur
 
 ---
 
-### `03  Rescuties — Cloud Disaster Response Platform`
+### `05  Rescuties — Cloud Disaster Response Platform`
 
 A cloud-based disaster response platform developed using AWS services, authentication, and location-aware functionality.
 
@@ -115,7 +131,7 @@ A cloud-based disaster response platform developed using AWS services, authentic
 
 ---
 
-### `04  PAWsport — Agentic Group Travel Planner`
+### `06  PAWsport — Agentic Group Travel Planner`
 
 An AI-assisted group travel planner designed to understand shared preferences, resolve group constraints, and turn scattered ideas into collaborative travel plans.
 
@@ -130,7 +146,7 @@ An AI-assisted group travel planner designed to understand shared preferences, r
 ### `NAMS — Network Assistant Management System`
 
 ```text
-STATUS : DEPLOYED
+STATUS : PREVIOUSLY DEPLOYED
 ROLE   : Project Lead & Sole Developer
 ACCESS : INTERNAL
 ```
@@ -162,7 +178,13 @@ Internal asset-management platform developed to support infrastructure inventory
 
 ```text
 [2026]
+HackAI Malaysia
+→ TOP 15 GRAND FINALIST — Agentic Cyber Defense
+→ Caventas Agentic Incident Response Planner
+
+[2026]
 MITRE Embedded Capture The Flag
+→ APU Project Lead
 → Secure embedded systems
 → Cryptography
 → System testing
@@ -184,7 +206,7 @@ APUBCC Devmatch 2.0
 
 ### `Cloud Center of Excellence Intern`
 **Malayan Banking Berhad (Maybank)**  
-2026
+August–November 2026
 
 - Cloud engineering and AWS architecture
 - Terraform / Infrastructure as Code
@@ -288,14 +310,6 @@ Whether I'm troubleshooting infrastructure, learning an unfamiliar technology du
 
 ---
 
-## `$ snake --eat=contributions`
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=fieqah-faisal&theme=matrix&style=snake" width="100%" alt="fieqah-faisal contributions, eaten by a snake" />
-</p>
-
----
-
 ## `$ ssh connect`
 
 <p align="center">
@@ -304,7 +318,7 @@ Whether I'm troubleshooting infrastructure, learning an unfamiliar technology du
   <img src="https://img.shields.io/badge/GitHub-follow-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117" alt="GitHub" />
 </a>
 
-<a href="https://www.linkedin.com/in/syafieqah-binti-ahmad-shukri-754ba9338/">
+<a href="https://www.linkedin.com/in/syafieqah-ahmad-754ba9338/">
   <img src="https://img.shields.io/badge/LinkedIn-connect-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=0D1117" alt="LinkedIn" />
 </a>
 
@@ -314,13 +328,4 @@ Whether I'm troubleshooting infrastructure, learning an unfamiliar technology du
 
 <p align="center">
   <code>Always learning. Usually building. Occasionally wondering why I joined another hackathon.</code>
-</p>
-
-<p align="center">
-  <sub>
-    SYAFIEQAH · 
-    <a href="https://www.gitskins.com/readme-generator?template=community-green-screen-rl3j">Green Screen</a>
-    template by 
-    <a href="https://www.gitskins.com/templates">GitSkins</a>
-  </sub>
 </p>
